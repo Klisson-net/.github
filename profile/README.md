@@ -18,7 +18,7 @@ A free, open source C and C++ ecosystem for learning, teaching and developing.
 ---
 
 > [!IMPORTANT]
-> **Klisson continues as [Clover Notebook](https://clover-notebook.net/)**, a free and open source C and C++ environment for the browser and the desktop. Klisson itself is no longer developed, and its repositories stay here as a record. [Try Clover Notebook](https://ide.clover-notebook.net/) · [See its code](https://github.com/clover-notebook)
+> **Klisson continues as [Clover Notebook](https://clover-notebook.net/)**, a free and open source C and C++ environment for the browser and the desktop. The work goes on there, and Klisson's repositories stay here as a record. [Try Clover Notebook](https://ide.clover-notebook.net/) · [See its code](https://github.com/clover-notebook)
 
 ## Programming should be accessible to everyone.
 
@@ -29,7 +29,7 @@ The name? *Klisson*, pronounced /kli.sɔ̃/ ("K-Li-SSON"), comes from the *calis
 ## The Klisson ecosystem
 
 > [!NOTE]
-> Klisson stopped in its foundation and design phase, in December 2026. The rest of this page describes what we were planning to build, not features of a released product.
+> By December 2026, Klisson had a working preview of its [browser IDE](https://github.com/Klisson-net/website_ide), which compiles and runs one C17 file in the browser, and a [C23 library](https://github.com/S-L-A-K-E-R/C23_compat) that Clover Notebook now uses. The rest of this page is the original plan, not a list of features released under the Klisson name.
 
 | Project | What we are building |
 | :--- | :--- |
