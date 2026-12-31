@@ -68,7 +68,7 @@ Our first priority is a dependable local compiler and browser workspace. From th
 
 ## Source and permissions
 
-Klisson is open source. Platform code is licensed under [AGPL-3.0-or-later](https://github.com/Klisson-net/project-info/blob/main/LICENSES/AGPL-3.0-or-later.txt). Courses, chapter videos and the project handbook use [CC BY-SA 4.0](https://github.com/Klisson-net/project-info/blob/main/LICENSES/CC-BY-SA-4.0.txt). Code examples, and the C23 compatibility files linked into your programs, use [MIT-0](https://github.com/Klisson-net/project-info/blob/main/LICENSES/MIT-0.txt), so they add no conditions to your work. The programs you write are yours. To distribute Klisson, or offer a modified version over a network, without providing its source, ask the project owner for a commercial licence. The licences do not cover the Klisson name or logo. [Licences and permissions](https://github.com/Klisson-net/project-info/blob/main/docs/source-and-permissions.md)
+Klisson is open source. Platform code is licensed under [AGPL-3.0-or-later](https://github.com/Klisson-net/project-info/blob/main/LICENSES/AGPL-3.0-or-later.txt). Courses, chapter videos and the project handbook use [CC BY-SA 4.0](https://github.com/Klisson-net/project-info/blob/main/LICENSES/CC-BY-SA-4.0.txt). Code examples, and the C23 compatibility files linked into your programs, use [MIT-0](https://github.com/Klisson-net/project-info/blob/main/LICENSES/MIT-0.txt), so they add no conditions to your work. The programs you write are yours. The licences do not cover the Klisson name or logo. [Licences and permissions](https://github.com/Klisson-net/project-info/blob/main/docs/source-and-permissions.md)
 
 ---
 
