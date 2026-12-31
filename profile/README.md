@@ -17,6 +17,9 @@ A free, open source C and C++ ecosystem for learning, teaching and developing.
 
 ---
 
+> [!IMPORTANT]
+> **Klisson continues as [Clover Notebook](https://clover-notebook.net/)**, a free and open source C and C++ environment for the browser and the desktop. The work goes on there, and Klisson's repositories stay here as a record. [Try Clover Notebook](https://ide.clover-notebook.net/) · [See its code](https://github.com/clover-notebook)
+
 ## Programming should be accessible to everyone.
 
 Klisson is an independent project building a modern programming environment for C and C++. Whether you are writing your first `printf`, teaching a class or working on a multi-file application, the aim is to give you the tools to focus on your code rather than on setting up your environment.
@@ -26,7 +29,7 @@ The name? *Klisson*, pronounced /kli.sɔ̃/ ("K-Li-SSON"), comes from the *calis
 ## The Klisson ecosystem
 
 > [!NOTE]
-> Klisson is currently in its foundation and design phase. The experiences below describe what we are building, not features available in a released product.
+> By December 2026, Klisson had a working preview of its [browser IDE](https://github.com/Klisson-net/website_ide), which compiles and runs one C17 file in the browser, and a [C23 library](https://github.com/S-L-A-K-E-R/C23_compat) that Clover Notebook now uses. The rest of this page is the original plan, not a list of features released under the Klisson name.
 
 | Project | What we are building |
 | :--- | :--- |
@@ -65,7 +68,7 @@ Our first priority is a dependable local compiler and browser workspace. From th
 
 ## Source and permissions
 
-Klisson is open source. Platform code is licensed under [AGPL-3.0-or-later](https://github.com/Klisson-net/project-info/blob/main/LICENSES/AGPL-3.0-or-later.txt). Courses, chapter videos and the project handbook use [CC BY-SA 4.0](https://github.com/Klisson-net/project-info/blob/main/LICENSES/CC-BY-SA-4.0.txt). Code examples, and the C23 compatibility files linked into your programs, use [MIT-0](https://github.com/Klisson-net/project-info/blob/main/LICENSES/MIT-0.txt), so they add no conditions to your work. The programs you write are yours. To distribute Klisson, or offer a modified version over a network, without providing its source, ask the project owner for a commercial licence. The licences do not cover the Klisson name or logo. [Licences and permissions](https://github.com/Klisson-net/project-info/blob/main/docs/source-and-permissions.md)
+Klisson is open source. Platform code is licensed under [AGPL-3.0-or-later](https://github.com/Klisson-net/project-info/blob/main/LICENSES/AGPL-3.0-or-later.txt). Courses, chapter videos and the project handbook use [CC BY-SA 4.0](https://github.com/Klisson-net/project-info/blob/main/LICENSES/CC-BY-SA-4.0.txt). Code examples, and the C23 compatibility files linked into your programs, use [MIT-0](https://github.com/Klisson-net/project-info/blob/main/LICENSES/MIT-0.txt), so they add no conditions to your work. The programs you write are yours. The licences do not cover the Klisson name or logo. [Licences and permissions](https://github.com/Klisson-net/project-info/blob/main/docs/source-and-permissions.md)
 
 ---
 
