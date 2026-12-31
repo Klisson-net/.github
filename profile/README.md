@@ -17,6 +17,9 @@ A free, open source C and C++ ecosystem for learning, teaching and developing.
 
 ---
 
+> [!IMPORTANT]
+> **Klisson continues as [Clover Notebook](https://clover-notebook.net/)**, a free and open source C and C++ environment for the browser and the desktop. Klisson itself is no longer developed, and its repositories stay here as a record. [Try Clover Notebook](https://ide.clover-notebook.net/) · [See its code](https://github.com/clover-notebook)
+
 ## Programming should be accessible to everyone.
 
 Klisson is an independent project building a modern programming environment for C and C++. Whether you are writing your first `printf`, teaching a class or working on a multi-file application, the aim is to give you the tools to focus on your code rather than on setting up your environment.
@@ -26,7 +29,7 @@ The name? *Klisson*, pronounced /kli.sɔ̃/ ("K-Li-SSON"), comes from the *calis
 ## The Klisson ecosystem
 
 > [!NOTE]
-> Klisson is currently in its foundation and design phase. The experiences below describe what we are building, not features available in a released product.
+> Klisson stopped in its foundation and design phase, in December 2026. The rest of this page describes what we were planning to build, not features of a released product.
 
 | Project | What we are building |
 | :--- | :--- |
